@@ -17,7 +17,6 @@
 
 ```bash
 git clone https://github.com/Cuxon/front.git
-cd FiB
 ```
 
 ### 2. Установка зависимости
